@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Alex
 
-<!--
-**alex-ssendege/alex-ssendege** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst | Accountant | CPA (Uganda)
 
-Here are some ideas to get you started:
+I'm a data-driven accounting and business professional with 12+ years of experience helping organizations improve financial performance, reporting accuracy, and operational efficiency. My background spans accounting, taxation, business management, and data analysis, giving me a unique ability to translate complex data into actionable business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I specialize in Excel, SQL, Power BI, Tableau, and financial analysis, with a passion for building dashboards, automating reports, and uncovering trends that support better decision-making.
+
+### What You'll Find Here
+
+* Data analytics projects using Excel, SQL, Power BI, and Tableau
+* Financial analysis and business intelligence dashboards
+* Data cleaning, transformation, and reporting solutions
+* Portfolio projects demonstrating real-world problem solving
+
+### Currently Learning
+
+* Advanced SQL for analytics
+* Data visualization best practices
+* Business intelligence and financial modeling
+* CMA (Certified Management Accountant) program
+
+### Let's Connect
+
+I'm actively pursuing Data Analyst, Financial Analyst, and Business Analyst opportunities and enjoy collaborating on projects that turn data into meaningful insights.
